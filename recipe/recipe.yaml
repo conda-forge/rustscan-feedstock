@@ -1,5 +1,5 @@
 context:
-  version: "3.0.0"
+  version: "4.0.0"
 
 package:
   name: rustscan
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/bee-san/RustScan/archive/${{ version }}.tar.gz
-  sha256: a1685b3fc524cbfea4bafdfd61e1f183a896b7c87d0343196c5ba8641581751f
+  sha256: 1346a6712980b1a5a0c8669534dd4a3cdd8ebf0e677f363716b665d02453dbc2
 
 build:
   number: 0
